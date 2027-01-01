@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&amp;family=Lora:ital,wght@0,400;0,500;0,600;1,400&amp;family=Cinzel:wght@400;500;600&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles.css?v=32ec747b" />
+  <link rel="stylesheet" href="/styles.css?v=978c8919" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -67,7 +67,7 @@
     <nav class="navbar scrolled">
       <div class="container nav-inner">
         <a href="/" class="nav-logo"><span class="nav-logo-text">Ru-Sahaf Cafe</span></a>
-        <a href="/" hreflang="tr" lang="tr" class="lang-link">Türkçe</a>
+        <a href="/" hreflang="tr" lang="tr" class="lang-link" onclick="try{localStorage.setItem('ru-lang','tr')}catch(e){}">Türkçe</a>
       </div>
     </nav>
     <main class="article">
@@ -85,9 +85,103 @@
         <li><strong>Dibek coffee</strong>, traditionally ground in a stone mortar.</li>
         <li><strong>Menengiç</strong>, a hot drink made from roasted wild pistachio. It contains no coffee beans.</li>
         <li><strong>Espresso drinks</strong>: cappuccino, latte, cortado, flat white, filter coffee and iced versions.</li>
-        <li><strong>Something to eat</strong>: toasted sandwiches, the plate of the day, cheesecake, tiramisu and waffles.</li>
+        <li><strong>Something to eat</strong>: toasted sandwiches, cheesecake, tiramisu and waffles.</li>
       </ul>
-      <p><a href="/#menu">See the full menu with prices</a> (in Turkish).</p>
+
+      <h2 id="menu">Menu and prices</h2>
+      <p>Prices are in Turkish lira (TL) and may change.</p>
+      <div class="faq-list">
+        <details>
+        <summary>Food</summary>
+        <ul class="menu-list">
+          <li><span class="menu-name">Gün Tabağı (house platter)</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">290 TL</span></li>
+          <li><span class="menu-name">Bowl of popcorn</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">90 TL</span></li>
+          <li><span class="menu-name">Toasted sandwich <em>(mixed · Turkish sausage · cheese)</em></span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">160 TL</span></li>
+        </ul>
+        </details>
+        <details open>
+        <summary>Turkish coffee and hot drinks</summary>
+        <ul class="menu-list">
+          <li><span class="menu-name">Turkish coffee</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">130 TL</span></li>
+          <li><span class="menu-name">Double Turkish coffee</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">170 TL</span></li>
+          <li><span class="menu-name">Kurdish coffee</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">130 TL</span></li>
+          <li><span class="menu-name">Dibek coffee</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">130 TL</span></li>
+          <li><span class="menu-name">Menengiç (wild pistachio)</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">130 TL</span></li>
+          <li><span class="menu-name">Strawberry Turkish coffee</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">130 TL</span></li>
+          <li><span class="menu-name">Chocolate Turkish coffee</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">130 TL</span></li>
+          <li><span class="menu-name">Mastic Turkish coffee</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">130 TL</span></li>
+          <li><span class="menu-name">Hot chocolate</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">150 TL</span></li>
+          <li><span class="menu-name">Salep (hot, milky, spiced)</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">150 TL</span></li>
+          <li><span class="menu-name">Herbal teas</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">130 TL</span></li>
+        </ul>
+        </details>
+        <details>
+        <summary>Desserts</summary>
+        <ul class="menu-list">
+          <li><span class="menu-name">Spoonful</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">190 TL</span></li>
+          <li><span class="menu-name">Şölen</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">190 TL</span></li>
+          <li><span class="menu-name">Ruby Bella</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">180 TL</span></li>
+          <li><span class="menu-name">Cheesecake</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">210 TL</span></li>
+          <li><span class="menu-name">Tiramisu</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">190 TL</span></li>
+          <li><span class="menu-name">Lotus biscuit cake</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">210 TL</span></li>
+          <li><span class="menu-name">Volcano cake</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">200 TL</span></li>
+          <li><span class="menu-name">Vudd Bella</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">210 TL</span></li>
+          <li><span class="menu-name">Devil's food cake</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">210 TL</span></li>
+          <li><span class="menu-name">Special waffle</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">270 TL</span></li>
+        </ul>
+        </details>
+        <details>
+        <summary>Cold drinks</summary>
+        <ul class="menu-list">
+          <li><span class="menu-name">Ice Cappuccino</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">170 TL</span></li>
+          <li><span class="menu-name">Ice Americano</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">150 TL</span></li>
+          <li><span class="menu-name">Ice Latte</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">175 TL</span></li>
+          <li><span class="menu-name">Ice Mocha</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">175 TL</span></li>
+          <li><span class="menu-name">Ice Caramel Macchiato</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">170 TL</span></li>
+          <li><span class="menu-name">Ice Caramel Italian Latte</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">175 TL</span></li>
+          <li><span class="menu-name">Ice White Mocha</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">175 TL</span></li>
+          <li><span class="menu-name">Caramel Frappe</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">160 TL</span></li>
+          <li><span class="menu-name">Ice Irish Latte</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">175 TL</span></li>
+          <li><span class="menu-name">Milkshake</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">160 TL</span></li>
+          <li><span class="menu-name">Lemonade</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">160 TL</span></li>
+          <li><span class="menu-name">Cool Lime</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">160 TL</span></li>
+          <li><span class="menu-name">Ice Tea · Cola</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">90 TL</span></li>
+          <li><span class="menu-name">Special cocktail</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">170 TL</span></li>
+          <li><span class="menu-name">Churchill</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">150 TL</span></li>
+          <li><span class="menu-name">Frozen</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">160 TL</span></li>
+          <li><span class="menu-name">Smoothie</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">170 TL</span></li>
+          <li><span class="menu-name">Blue lemonade</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">160 TL</span></li>
+          <li><span class="menu-name">Blue soda</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">160 TL</span></li>
+          <li><span class="menu-name">Strawberry lemonade</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">160 TL</span></li>
+          <li><span class="menu-name">Hibiscus</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">160 TL</span></li>
+        </ul>
+        </details>
+        <details>
+        <summary>Espresso and filter coffee</summary>
+        <ul class="menu-list">
+          <li><span class="menu-name">Cappuccino</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">160 TL</span></li>
+          <li><span class="menu-name">Long Black</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">140 TL</span></li>
+          <li><span class="menu-name">Americano</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">140 TL</span></li>
+          <li><span class="menu-name">Latte</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">170 TL</span></li>
+          <li><span class="menu-name">Lotus Latte</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">180 TL</span></li>
+          <li><span class="menu-name">Chai Tea Latte</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">180 TL</span></li>
+          <li><span class="menu-name">Macchiato</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">160 TL</span></li>
+          <li><span class="menu-name">Cortado</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">160 TL</span></li>
+          <li><span class="menu-name">Latte Macchiato</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">170 TL</span></li>
+          <li><span class="menu-name">Caramel Macchiato</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">170 TL</span></li>
+          <li><span class="menu-name">White chocolate</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">170 TL</span></li>
+          <li><span class="menu-name">Mocha</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">170 TL</span></li>
+          <li><span class="menu-name">Flat White</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">160 TL</span></li>
+          <li><span class="menu-name">Filter coffee</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">150 TL</span></li>
+          <li><span class="menu-name">Espresso</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">100 TL</span></li>
+          <li><span class="menu-name">Filter coffee with milk</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">160 TL</span></li>
+          <li><span class="menu-name">Caramel Latte</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">170 TL</span></li>
+          <li><span class="menu-name">Vanilla latte</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">170 TL</span></li>
+          <li><span class="menu-name">Hazelnut Latte</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">170 TL</span></li>
+          <li><span class="menu-name">Turkish tea</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price">50 TL</span></li>
+        </ul>
+        </details>
+      </div>
 
       <h2>Books, cats and live music</h2>
       <p>The shelves are full of second-hand books, and the upper floor is where you will find the cats. There is live music every Saturday from 18:30 to 20:30.</p>
@@ -115,7 +209,7 @@
     <footer class="footer">
       <div class="container footer-inner">
         <a href="/" class="footer-logo"><span class="footer-logo-text">Ru-Sahaf Cafe</span></a>
-        <p><a href="/#menu">Menu</a> · <a href="/dogubayazit-gezi-rehberi/" hreflang="tr">Doğubayazıt guide (Turkish)</a></p>
+        <p><a href="#menu">Menu</a> · <a href="/dogubayazit-gezi-rehberi/" hreflang="tr">Doğubayazıt guide (Turkish)</a></p>
       </div>
     </footer>
   </div>
