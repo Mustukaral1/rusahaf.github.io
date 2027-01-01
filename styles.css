@@ -627,6 +627,8 @@ body::before {
   text-underline-offset: 4px;
 }
 
+.reviews-more { margin: 24px 0 0; text-align: center; }
+
 .faq { padding: 96px 0; }
 .faq-inner { max-width: 768px; }
 .faq-heading {
